@@ -1,0 +1,141 @@
+1. Preparação
+
+Extraia o ZIP em uma pasta, por exemplo:
+
+smart_office_complete_final/
+
+
+Dentro dela, você terá várias pastas importantes:
+
+app/ → aplicação web Flask (módulos, templates, static)
+
+scripts/ → scripts de simulação e geração de relatórios
+
+notebooks/ → notebook de análise exploratória
+
+docs/ → documentação, roteiro e slides
+
+dashboards/ → imagens placeholder de dashboards Power BI/Tableau
+
+tests/ → testes automatizados
+
+data/ → datasets simulados
+
+2. Executando a aplicação Web
+
+Abra um terminal dentro da pasta do projeto.
+
+Crie e ative um ambiente virtual Python:
+
+python -m venv venv
+source venv/bin/activate  # Linux/macOS
+venv\Scripts\activate     # Windows
+
+
+Instale as dependências:
+
+pip install -r requirements.txt
+
+
+Execute a aplicação:
+
+python app/app.py
+
+
+C
+
+Explicação: “Estamos abrindo a aplicação web que integra todos os módulos do projeto.”
+
+3. Módulo 1 – Dashboard de Gerenciamento de Projetos
+
+Arquivo/pasta para abrir: app/templates/dashboard.html ou diretamente na aplicação /
+
+O que mostrar e falar:
+
+Backlog: lista de User Stories (gerado com IA).
+
+Gráfico Burndown: acompanha progresso da sprint (scripts/simulate_sprint_progress.py gerou os dados).
+
+KPIs: Velocity, CPI, SPI.
+
+Lista de riscos: gerada com IA na documentação (docs/generated/).
+
+Fale que cumpre o requisito “Planejamento Estratégico com IA para documentação”.
+
+4. Módulo 2 – Dashboard de Monitoramento IoT
+
+Arquivo/pasta para abrir: app/templates/iot_dashboard.html ou /iot
+
+O que mostrar e falar:
+
+Gráficos interativos de consumo de energia, ocupação e temperatura, usando dados simulados (data/simulated_iot.csv gerado pelo scripts/simulate_iot.py).
+
+Integração visual com dashboards criados no Power BI / Tableau (dashboards/).
+
+Requisito: “Gestão Analítica e Simulação”.
+
+5. Módulo 3 – Análise e Insights
+
+Arquivo/pasta para abrir: /insights na aplicação ou slides (docs/apresentacao.pptx)
+
+O que mostrar e falar:
+
+Correlacione entrega de funcionalidades (ex: sensores de luz automáticos) com redução de consumo.
+
+Destaque data storytelling do notebook (notebooks/analysis_notebook.ipynb).
+
+Requisito: “Execução Ágil e Análise de Dados com Python para monitoramento de métricas”.
+
+6. Módulo 4 – Relatórios Inteligentes com IA
+
+Arquivo/pasta para abrir: /reports ou scripts/report_generator_ai.py
+
+O que mostrar e falar:
+
+Clique em “Gerar Relatório de Status” → IA ou demo offline gera arquivo em docs/generated/.
+
+Clique em “Gerar Lições Aprendidas” → arquivo final também em docs/generated/.
+
+Requisito: “Business Intelligence e Visão Estratégica para apresentação de resultados”.
+
+7. Documentação e Entregáveis
+
+Pastas/arquivos importantes para mostrar:
+
+docs/Project_Charter.md → documento inicial com IA
+
+docs/Product_Backlog.md → backlog inicial
+
+notebooks/analysis_notebook.ipynb → análise de dados
+
+dashboards/ → imagens de dashboards
+
+docs/apresentacao.pptx → slides prontos para apresentação
+
+docs/script_apresentacao.md → roteiro detalhado
+
+Fale que todos os entregáveis solicitados pelo professor estão incluídos no mesmo pacote.
+
+8. Testes e Modo Demo
+
+Testes automatizados: abra tests/test_app.py e explique que pytest valida rotas e funcionalidades.
+
+Modo Demo Offline:
+
+Sem OPENAI_API_KEY, os relatórios gerados serão simulados, garantindo que o professor consiga testar mesmo offline.
+
+Login padrão: admin/admin se não houver .env.
+
+9. Apresentação final
+
+Abra o arquivo docs/apresentacao.pptx e siga o roteiro dos slides:
+
+Introdução / objetivo
+
+Módulo 1 → 4 (resumo e prints)
+
+Insights & resultados
+
+Conclusão
+
+Dica: siga a ordem dos slides e use os exemplos reais da aplicação e dos gráficos.

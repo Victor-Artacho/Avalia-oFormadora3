@@ -1,0 +1,128 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Meu app 
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" padding>
+  <h1>Botões</h1>
+
+  <!-- Botão que executa uma função -->
+  <ion-button (click)="botaoClicado()">Padrão</ion-button>
+
+  <!-- Botão com link para o Google -->
+  <ion-button href="https://www.google.com" target="_blank">
+    Link
+  </ion-button>
+
+   <h4>Cores</h4>
+   <ion-button color="primary">Primary</ion-button>
+   <ion-button color="secondary">Secondary</ion-button>
+   <ion-button color="tertiary">Tertiary</ion-button>
+
+   <ion-button color="success">success</ion-button>
+   <ion-button color="warning">warning</ion-button>
+   <ion-button color="danger">danger</ion-button>
+   <ion-button color="light">light</ion-button>
+   <ion-button color="medium">medium</ion-button>
+   <ion-button color="dark">dark</ion-button>
+
+   <h4>Expandido</h4>
+   <ion-button expand="full">Full</ion-button>
+   <ion-button expand="block">block</ion-button>
+
+   <h4>Arredondado</h4>
+   <ion-button shape="round">Arredondado</ion-button>
+
+   <h4>Preenchimento</h4>
+   <ion-button fill="outline" color="warning" expand="block"
+   >Preenchimento</ion-button>
+
+   <h4>Ícones</h4>
+   <ion-button>
+    <ion-icon slot="start" name="star"></ion-icon>
+    ícone
+   </ion-button>
+
+   <h4>Tamanhos</h4>
+   <ion-button size="large">Large</ion-button>
+   <ion-button>Padrão</ion-button>
+   <ion-button size="Small">Small</ion-button>
+
+</ion-content>
+
+
+home.page.ts
+
+import { Component } from '@angular/core';
+import {
+  IonHeader,
+  IonToolbar,
+  IonTitle,
+  IonContent,
+  IonButton,
+  IonIcon,
+} from '@ionic/angular/standalone';
+
+@Component({
+  selector: 'app-home',
+  templateUrl: 'home.page.html',
+  styleUrls: ['home.page.scss'],
+  imports: [
+    IonHeader,
+    IonToolbar,
+    IonTitle,
+    IonContent,
+    IonButton,
+    IonIcon,
+  ],
+})
+export class HomePage {
+  constructor() {}
+
+  botaoClicado() {
+    alert('Você clicou no botão!');
+  }
+}
+
+
+
+
+
+
+index.html 
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Ionic App</title>
+
+  <base href="/" />
+
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="msapplication-tap-highlight" content="no" />
+
+  <link rel="icon" type="image/png" href="assets/icon/favicon.png" />
+
+  <!-- add to homescreen for ios -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+  <!-- Ionicons scripts -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+  <app-root></app-root>
+</body>
+
+</html>
+
